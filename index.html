@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#667b65">
+<title>Fauzy & Nisa — Undangan Pernikahan</title>
+<style>
+:root{--sage:#748873;--deep:#344a3b;--pale:#eef2e9;--cream:#faf9f3;--gold:#b49a67;--ink:#344238}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:38px 20px;background:linear-gradient(140deg,#e7eee4,#f8f6ed 55%,#e2e9df);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"❧";position:absolute;color:#9cad96;opacity:.45;font-size:150px}.hero:before{top:8px;left:-15px;transform:rotate(-35deg)}.hero:after{bottom:0;right:-12px;transform:rotate(145deg)}
+.hero-inner{max-width:580px;position:relative;z-index:1;border:1px solid #b9c6b3;padding:45px 25px 38px;width:100%;background:#ffffff9c}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--sage)}
+h1{font-size:clamp(46px,12vw,76px);font-weight:400;line-height:1.05;color:var(--deep);margin:22px 0 10px}
+.amp{font-style:italic;color:var(--gold);font-size:.7em}
+.rule{width:70px;height:1px;background:var(--gold);margin:24px auto}
+p{line-height:1.75}.guest{margin:26px auto 6px;font-size:23px;color:var(--deep);font-style:italic;overflow-wrap:anywhere}
+.btn{display:inline-block;border:1px solid var(--sage);color:var(--deep);padding:12px 20px;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;background:transparent;cursor:pointer}
+section{padding:66px 20px;text-align:center}.wrap{max-width:700px;margin:auto}.eyebrow{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--sage)}
+h2{font-size:34px;font-weight:400;color:var(--deep);margin:12px 0 20px}
+.names{font-size:30px;color:var(--deep);line-height:1.5}.muted{color:#6d786d;font-size:14px}
+.card{background:var(--pale);padding:28px 22px;margin:18px auto;max-width:520px;border:1px solid #d7dfd2}
+.date{font-size:25px;color:var(--deep);margin:12px 0}.count{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0}.unit{background:white;border:1px solid #d9e0d4;padding:12px 14px;min-width:68px}.unit b{display:block;font-size:25px;color:var(--deep);font-weight:400}.unit span{font:10px Arial,sans-serif;letter-spacing:.1em;color:#788675}
+footer{padding:35px 20px;text-align:center;background:#e7ede3;color:#61725f;font-size:13px}
+.formrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px auto}.formrow input{padding:12px;border:1px solid #bdcbb8;background:#fff;font-size:14px;min-width:0;flex:1;max-width:330px}
+.small{font:11px Arial,sans-serif;color:#788675;line-height:1.6}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="kicker">Undangan Pernikahan</div>
+  <div class="rule"></div>
+  <p class="muted">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+  <p class="muted">Dengan memohon rahmat dan ridha Allah SWT</p>
+  <h1>Fauzy <span class="amp">&</span><br>Nisa</h1>
+  <div class="rule"></div>
+  <p class="kicker">Kepada Yth.</p>
+  <div class="guest" id="guestName">Bapak/Ibu/Saudara/i</div>
+  <p class="muted">Kami mengundang Anda untuk menjadi bagian dari hari bahagia kami.</p>
+  <a class="btn" href="#undangan">BUKA UNDANGAN</a>
+ </div>
+</header>
+<section id="undangan">
+ <div class="wrap">
+  <div class="eyebrow">Assalamu’alaikum warahmatullahi wabarakatuh</div>
+  <h2>Dengan memohon keberkahan-Nya</h2>
+  <p class="muted">Dengan segala kerendahan hati, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dan memberikan doa restu pada pernikahan kami.</p>
+  <div class="names">Fauzy <span class="amp">&</span> Nisa</div>
+  <div class="rule"></div>
+  <div class="eyebrow">Hari Bahagia Kami</div>
+  <div class="date">Sabtu, 28 Agustus 2027</div>
+  <div class="count" aria-label="Hitung mundur">
+   <div class="unit"><b id="days">—</b><span>HARI</span></div>
+   <div class="unit"><b id="hours">—</b><span>JAM</span></div>
+   <div class="unit"><b id="minutes">—</b><span>MENIT</span></div>
+   <div class="unit"><b id="seconds">—</b><span>DETIK</span></div>
+  </div>
+  <div class="card">
+   <div class="eyebrow">Lokasi Acara</div>
+   <h2 style="font-size:26px">Purwodadi</h2>
+   <p class="muted">Purwodadi, Jawa Tengah</p>
+   <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Purwodadi%2C%20Jawa%20Tengah">LIHAT PETA</a>
+  </div>
+  <p class="muted">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
+  <p style="color:var(--deep);font-style:italic">Wassalamu’alaikum warahmatullahi wabarakatuh</p>
+  <div class="rule"></div>
+  <div class="eyebrow">Dengan penuh rasa syukur</div>
+  <div class="names">Fauzy & Nisa</div>
+ </div>
+</section>
+<section style="background:#eef2e9">
+ <div class="wrap">
+  <div class="eyebrow">Bagikan Undangan</div>
+  <h2>Undangan untuk setiap tamu</h2>
+  <p class="muted">Masukkan nama tamu untuk membuat tautan personal. Saat tautan dibuka, nama tersebut akan tampil otomatis.</p>
+  <div class="formrow">
+   <input id="nameInput" placeholder="Contoh: Bapak Ahmad & Keluarga" aria-label="Nama tamu">
+   <button class="btn" id="makeLink">BUAT LINK</button>
+  </div>
+  <p id="linkResult" class="small" aria-live="polite"></p>
+  <button class="btn" id="copyLink" style="display:none">SALIN LINK</button>
+  <p class="small">Catatan: fitur pembuat link bekerja setelah file ini diunggah ke hosting dan dibuka melalui alamat website.</p>
+ </div>
+</section>
+<footer>
+ <p>Terima kasih atas doa dan restunya.</p>
+ <p>Fauzy & Nisa · 28.08.2027</p>
+</footer>
+<script>
+const params = new URLSearchParams(window.location.search);
+const guest = params.get('to');
+if (guest && guest.trim()) document.getElementById('guestName').textContent = guest.trim();
+const target = new Date('2027-08-28T00:00:00+07:00').getTime();
+function tick(){
+ const diff=target-Date.now();
+ if(diff<=0){['days','hours','minutes','seconds'].forEach(id=>document.getElementById(id).textContent='0');return;}
+ const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
+ Object.entries(vals).forEach(([id,v])=>document.getElementById(id).textContent=v);
+}
+tick();setInterval(tick,1000);
+let generated='';
+document.getElementById('makeLink').addEventListener('click',()=>{
+ const n=document.getElementById('nameInput').value.trim();
+ const out=document.getElementById('linkResult');
+ if(!n){out.textContent='Isi nama tamu terlebih dahulu.';return;}
+ const u=new URL(window.location.href);u.searchParams.set('to',n);generated=u.toString();
+ out.textContent=generated;document.getElementById('copyLink').style.display='inline-block';
+});
+document.getElementById('copyLink').addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(generated);document.getElementById('copyLink').textContent='LINK TERSALIN ✓';}
+ catch(e){document.getElementById('linkResult').textContent='Salin tautan ini secara manual: '+generated;}
+});
+</script>
+</body>
+</html>
