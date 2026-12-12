@@ -565,41 +565,47 @@ p {line-height:1.8}
 
 
 <!-- WEDDING GIFT -->
-<section class="gift">
- <div class="section-inner">
 
-  <div class="eyebrow">TANDA KASIH</div>
+<section class="gift" id="gift">
   <h2>Wedding Gift</h2>
-
   <p>
-   Bagi keluarga dan sahabat yang berhalangan hadir
-   namun ingin mengirimkan tanda kasih, dapat menggunakan
-   informasi rekening berikut. Bagian ini dapat dilengkapi nanti.
+    Doa restu Anda merupakan hadiah terindah bagi kami.
+    Namun, apabila ingin memberikan tanda kasih,
+    dapat melalui:
   </p>
 
-  <div class="bank">
-
-   <div class="eyebrow">BANK</div>
-   <h3>[Nama Bank — isi nanti]</h3>
-
-   <strong>[Nomor rekening — isi nanti]</strong>
-
-   <p>a.n. [Nama pemilik rekening — isi nanti]</p>
-
-   <button class="copy" type="button"
-    onclick="alert('Nomor rekening belum diisi.')">
-    SALIN NOMOR REKENING
-   </button>
-
+  <div class="gift-card">
+    <h3>Transfer Hadiah</h3>
+    <p>Bank Syariah Indonesia (BSI)</p>
+    <h2>7320281452</h2>
+    <p>a.n. Nisa Rana Sabihah</p>
+    <button type="button" onclick="copyGift('7320281452')">
+      SALIN NOMOR REKENING
+    </button>
   </div>
 
-  <p class="hint">
-   Informasi rekening dan QRIS dapat ditambahkan setelah datanya siap.
-  </p>
+  <div class="gift-card">
+    <h3>Kirim Kado</h3>
+    <p><strong>Nama Penerima:</strong> Nisa</p>
+    <p><strong>WhatsApp:</strong> 082298909903</p>
+    <p><strong>Alamat Pengiriman:</strong></p>
+    <p>
+      Jl. Raden Intan 6 No. 7,<br>
+      RT 08 RW 08, Cibodas,<br>
+      Tangerang, 15138
+    </p>
 
- </div>
+    <button type="button"
+      onclick="copyGift('Nisa\n082298909903\nJl. Raden Intan 6 No. 7, RT 08 RW 08, Cibodas - Tangerang, 15138')">
+      SALIN ALAMAT
+    </button>
+
+    <button type="button"
+      onclick="copyGift('082298909903')">
+      SALIN NOMOR WHATSAPP
+    </button>
+  </div>
 </section>
-
 
 <!-- PENUTUP -->
 <section class="closing">
@@ -626,7 +632,6 @@ p {line-height:1.8}
 <div class="footer">
  Undangan Pernikahan Fauzy & Nisa · 28 Agustus 2027
 </div>
-
 
 <script>
 
@@ -844,6 +849,25 @@ function loadGuestbook() {
 
 loadGuestbook();
 
+  function copyGift(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text)
+      .then(() => alert('Berhasil disalin!'))
+      .catch(() => fallbackCopy(text));
+  } else {
+    fallbackCopy(text);
+  }
+}
+
+function fallbackCopy(text) {
+  const input = document.createElement('textarea');
+  input.value = text;
+  document.body.appendChild(input);
+  input.select();
+  document.execCommand('copy');
+  input.remove();
+  alert('Berhasil disalin!');
+}
 </script>
 
 </body>
